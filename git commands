@@ -1,0 +1,17 @@
+git init
+Touch app.js first.html second.css
+git add .
+git commit -m"save the changes"
+git branch feature-login
+git checkout feature-login
+git add app.js
+git commit -m "small changes saved"
+git checkout main
+git add second.css
+git commit -m "change style.css"
+git merge feature-login
+git feature-login main
+git diff Head~1 Head
+git reset feature login
+git checkout second.css
+git tag v1.0 "version1.0"
